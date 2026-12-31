@@ -1,0 +1,50 @@
+{
+  "name": "Md Mehrab Ali",
+  "email": "candidate@example.com",
+  "phone": "+91 XXXXXXXXXX",
+  "whatsappNumber": "+91 XXXXXXXXXX",
+  "education": "B.Tech in Computer Science and Engineering (CSE)",
+  "experienceSummary": "Motivated B.Tech CSE graduate with dual hands-on expertise in Customer Support & Relationship Management and Frontend Web Development (React.js, JavaScript, HTML5/CSS3). Proven ability in resolving complex client queries, managing CRM ticketing workflows (Zendesk), and developing clean, responsive user interfaces.",
+  "roles": [
+    "Frontend Developer",
+    "Customer Support Executive",
+    "React Developer",
+    "Customer Support Specialist",
+    "Technical Support Engineer"
+  ],
+  "skills": {
+    "frontend": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "REST APIs",
+      "Git & GitHub",
+      "Responsive Web Design",
+      "Redux / State Management"
+    ],
+    "customerSupport": [
+      "Customer Relationship Management (CRM)",
+      "Zendesk / Freshdesk",
+      "Voice & Non-Voice Support",
+      "Ticket Escalation & Resolution",
+      "Email & Chat Support",
+      "Client Communication & Soft Skills",
+      "Incident Troubleshooting",
+      "SLA Management"
+    ]
+  },
+  "preferredLocations": [
+    "Noida",
+    "Delhi NCR",
+    "Gurgaon",
+    "Remote"
+  ],
+  "experienceYears": 1.5,
+  "currentCTC": "₹3.5 LPA",
+  "expectedCTC": "₹4+ LPA",
+  "noticePeriod": "Immediate",
+  "linkedinUrl": "https://linkedin.com/in/your-profile",
+  "githubUrl": "https://github.com/mehrabali2001"
+}

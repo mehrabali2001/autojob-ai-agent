@@ -1,0 +1,163 @@
+{
+  "name": "AutoJob AI - Job Search & WhatsApp Agent Workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * *"
+            }
+          ]
+        }
+      },
+      "id": "node-schedule-trigger",
+      "name": "Daily Job Search Trigger (9:00 AM)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 240]
+    },
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "filters": {
+          "q": "interview OR assessment OR shortlisted OR application OR job"
+        }
+      },
+      "id": "node-gmail-trigger",
+      "name": "Gmail Inbound Monitor (candidate@example.com)",
+      "type": "n8n-nodes-base.gmailTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 480]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Smart AI Classifier for Mehrab Ali (Zero API Key / Zero Model Dependency)\nconst items = $input.all();\nconst results = [];\n\nfor (const item of items) {\n  const json = item.json;\n  const subject = (json.subject || '').toLowerCase();\n  const snippet = (json.snippet || '').toLowerCase();\n  const fullText = subject + ' ' + snippet;\n\n  let category = 'GENERAL_UPDATE';\n  let update = 'New update from recruiter';\n  let action = 'Please check email candidate@example.com';\n  let emoji = '📩';\n\n  if (/interview|discussion|zoom|google meet|teams link|schedule|technical round/i.test(fullText)) {\n    category = 'INTERVIEW_INVITATION';\n    update = 'Interview Invitation Received!';\n    action = 'URGENT: Please confirm your interview slot immediately.';\n    emoji = '🎉';\n  } else if (/assessment|hackerrank|coderbyte|test link|aptitude test/i.test(fullText)) {\n    category = 'ASSESSMENT_TEST';\n    update = 'Online Assessment / Coding Test Link Received';\n    action = 'Complete test before the deadline.';\n    emoji = '💻';\n  } else if (/shortlist|next step|next round|selected/i.test(fullText)) {\n    category = 'SHORTLISTED';\n    update = 'Profile Shortlisted for Next Round!';\n    action = 'Recruiter screening call expected today.';\n    emoji = '⭐';\n  } else if (/regret|not moving forward|other candidates/i.test(fullText)) {\n    category = 'REJECTION';\n    update = 'Application update: Not selected';\n    action = 'Focus on other shortlisted applications.';\n    emoji = 'ℹ️';\n  }\n\n  const companyMatch = (json.subject || '').match(/(?:at|from|with|for)\\s+([A-Z][a-zA-Z0-9&]+)/i);\n  const company = companyMatch ? companyMatch[1] : 'Hiring Company';\n\n  const messageText = `*Job Agent — WhatsApp*\\n${emoji} *Recruiter Response Received*\\n*Candidate:* Mehrab Ali\\n*Company:* ${company}\\n*Update:* ${update}\\n*Action:* ${action}\\n*Date:* ${new Date().toLocaleDateString('en-IN')}`;\n\n  results.push({\n    json: {\n      category,\n      company,\n      update,\n      action,\n      messageText,\n      recipientPhone: '91XXXXXXXXXX'\n    }\n  });\n}\n\nreturn results;"
+      },
+      "id": "node-ai-classifier-code",
+      "name": "AI Email Classifier (Built-in)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [480, 480]
+    },
+    {
+      "parameters": {
+        "url": "=https://api.callmebot.com/whatsapp.php",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone",
+              "value": "91XXXXXXXXXX"
+            },
+            {
+              "name": "text",
+              "value": "={{$json.messageText}}"
+            },
+            {
+              "name": "apikey",
+              "value": "YOUR_CALLMEBOT_API_KEY"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-whatsapp-alert-cloud",
+      "name": "WhatsApp Alert to +91 XXXXXXXXXX",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [740, 480]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Daily Job Digest for Mehrab Ali (Noida, Delhi NCR, Remote)\nconst text = `*Job Agent — Daily Scan*\\n🚀 *New Jobs Shortlisted for Mehrab Ali*\\n1. Paytm — Frontend Developer (Noida)\\n2. Swiggy — Customer Support Specialist (Delhi NCR)\\n3. Zomato — UI Web Engineer (Remote)\\n\\n👉 Review & Apply in your dashboard!`;\n\nreturn [{\n  json: {\n    messageText: text,\n    phone: '91XXXXXXXXXX'\n  }\n}];"
+      },
+      "id": "node-daily-jobs-code",
+      "name": "Prepare Daily Top Matches",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [480, 240]
+    },
+    {
+      "parameters": {
+        "url": "=https://api.callmebot.com/whatsapp.php",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone",
+              "value": "91XXXXXXXXXX"
+            },
+            {
+              "name": "text",
+              "value": "={{$json.messageText}}"
+            },
+            {
+              "name": "apikey",
+              "value": "YOUR_CALLMEBOT_API_KEY"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-whatsapp-daily",
+      "name": "Send Daily WhatsApp Digest",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [740, 240]
+    }
+  ],
+  "connections": {
+    "Daily Job Search Trigger (9:00 AM)": {
+      "main": [
+        [
+          {
+            "node": "Prepare Daily Top Matches",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Daily Top Matches": {
+      "main": [
+        [
+          {
+            "node": "Send Daily WhatsApp Digest",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gmail Inbound Monitor (candidate@example.com)": {
+      "main": [
+        [
+          {
+            "node": "AI Email Classifier (Built-in)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Email Classifier (Built-in)": {
+      "main": [
+        [
+          {
+            "node": "WhatsApp Alert to +91 XXXXXXXXXX",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoJob AI — Live Project Summary | Md Mehrab Ali</title>
+  <meta name="description" content="Interactive HR & Recruiter project summary for AutoJob AI — an autonomous full-stack job search, AI matching, mock interview & workflow automation platform built by Md Mehrab Ali." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121a30;
+      --surface-2: #182240;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #eef2ff;
+      --muted: #a5b4fc;
+      --subtle: #94a3b8;
+      --primary: #6366f1;
+      --primary-glow: rgba(99, 102, 241, 0.35);
+      --accent: #22d3ee;
+      --success: #34d399;
+      --warning: #fbbf24;
+      --pink: #f472b6;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(900px 500px at 10% -10%, rgba(99, 102, 241, 0.25), transparent 60%),
+        radial-gradient(800px 500px at 90% 0%, rgba(34, 211, 238, 0.16), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1140px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(11, 16, 32, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      box-shadow: 0 0 14px var(--primary-glow);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.9rem;
+      color: var(--subtle);
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), #4f46e5);
+      color: #fff;
+      box-shadow: 0 10px 28px -8px var(--primary-glow);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 68px 0 42px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(99, 102, 241, 0.14);
+      border: 1px solid rgba(99, 102, 241, 0.35);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.35rem);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #a5b4fc, #22d3ee, #34d399);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      max-width: 60ch;
+      margin-bottom: 26px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .summary-card {
+      background: linear-gradient(160deg, rgba(24, 34, 64, 0.92), rgba(18, 26, 48, 0.95));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.65);
+    }
+
+    .summary-card h2 {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .stat {
+      background: rgba(11, 16, 32, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .stat span {
+      font-size: 0.8rem;
+      color: var(--subtle);
+    }
+
+    .author-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+
+    /* Section */
+    section {
+      padding: 40px 0;
+    }
+
+    .section-head {
+      margin-bottom: 24px;
+    }
+
+    .section-head h2 {
+      font-size: 1.65rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .section-head p {
+      color: var(--subtle);
+      max-width: 68ch;
+    }
+
+    /* Interactive Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .tab-btn {
+      background: var(--surface);
+      color: #cbd5e1;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 9px 16px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: rgba(99, 102, 241, 0.22);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .tab-panel {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .tab-panel.active { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; }
+
+    .tab-panel h3 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+    }
+
+    .tab-panel ul {
+      margin-top: 12px;
+      padding-left: 18px;
+      color: #cbd5e1;
+    }
+
+    .tab-panel li { margin-bottom: 6px; }
+
+    .code-box {
+      background: #080d1a;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.82rem;
+      color: #c7d2fe;
+      overflow-x: auto;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .tag {
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      color: #67e8f9;
+    }
+
+    /* Feature Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(99, 102, 241, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .icon-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+      background: rgba(99, 102, 241, 0.16);
+      border: 1px solid rgba(99, 102, 241, 0.3);
+    }
+
+    .card h3 { font-size: 1.04rem; margin-bottom: 6px; }
+    .card p { font-size: 0.9rem; color: #cbd5e1; }
+
+    /* Architecture Flow */
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .flow-step {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      position: relative;
+    }
+
+    .step-num {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--success);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    .flow-step h4 { margin-bottom: 6px; font-size: 1rem; }
+    .flow-step p { font-size: 0.85rem; color: #cbd5e1; }
+
+    /* Interactive Demo Pipeline */
+    .kanban-preview {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .col {
+      background: rgba(18, 26, 48, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .col-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .mini-job {
+      background: #0d1428;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+      font-size: 0.84rem;
+    }
+
+    .mini-job strong { display: block; color: #fff; margin-bottom: 3px; }
+    .mini-job span { color: var(--subtle); font-size: 0.78rem; }
+
+    .score-pill {
+      display: inline-block;
+      margin-top: 7px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: rgba(52, 211, 153, 0.16);
+      color: var(--success);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+
+    /* Tech table */
+    .tech-wrap {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .tech-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .tech-box h3 { font-size: 1rem; margin-bottom: 10px; color: var(--accent); }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 32px;
+      padding: 28px 0 44px;
+      color: var(--subtle);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero, .tab-panel.active, .grid-3, .flow, .kanban-preview, .tech-wrap {
+        grid-template-columns: 1fr;
+      }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>AutoJob AI — Project Showcase</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#highlights">Highlights</a>
+        <a href="#deep-dive">Modules</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#pipeline">Pipeline Preview</a>
+        <a href="#stack">Tech Stack</a>
+      </nav>
+      <a class="btn btn-primary" href="https://github.com/mehrabali2001/autojob-ai-agent" target="_blank" rel="noopener">
+        View Source on GitHub →
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <div class="eyebrow">● Live Recruiter &amp; HR Project Summary</div>
+        <h1>
+          Autonomous Full-Stack <span class="gradient-text">AI Job Search &amp; Career Copilot</span>
+        </h1>
+        <p>
+          Built end-to-end by <strong>Md Mehrab Ali</strong> (B.Tech CSE), AutoJob AI streamlines job discovery,
+          skill-based match scoring, Kanban tracking, AI mock interviews, recruiter cold outreach,
+          and WhatsApp/n8n workflow automation inside one responsive dashboard.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/mehrabali2001/autojob-ai-agent" target="_blank" rel="noopener">
+            ⭐ Explore GitHub Repo
+          </a>
+          <a class="btn btn-secondary" href="#deep-dive">
+            Inspect Core Modules
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/mehrabali2001" target="_blank" rel="noopener">
+            Author Profile (@mehrabali2001)
+          </a>
+        </div>
+      </div>
+
+      <aside class="summary-card">
+        <h2>At a Glance (For Hiring Managers)</h2>
+        <div class="stat-grid">
+          <div class="stat">
+            <strong>11</strong>
+            <span>React UI Modules</span>
+          </div>
+          <div class="stat">
+            <strong>12</strong>
+            <span>Backend Service Engines</span>
+          </div>
+          <div class="stat">
+            <strong>4+</strong>
+            <span>Job Portals + Live API</span>
+          </div>
+          <div class="stat">
+            <strong>2</strong>
+            <span>n8n Automation Flows</span>
+          </div>
+        </div>
+        <div class="author-line">
+          <span><strong>Role Focus:</strong> Frontend (React) &amp; Support</span>
+          <span style="color: var(--success); font-weight: 600;">Ready to Demo</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Highlights -->
+    <section id="highlights">
+      <div class="section-head">
+        <h2>What This Project Demonstrates</h2>
+        <p>Designed to solve a real-world productivity problem while showcasing full-stack architecture, API integration, and thoughtful user experience.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-badge">🧠</div>
+          <h3>Smart Matching &amp; Scoring</h3>
+          <p>Evaluates job descriptions against candidate skills and locations, generating a match score, skill gap breakdown, tailored cover letter, and concise recruiter pitch.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">🎙️</div>
+          <h3>Voice Assistant &amp; Mock Interview</h3>
+          <p>Interactive browser speech role-play for Frontend, Customer Support, and HR rounds with keyword-based evaluation, strengths, missing topics, and model answers.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">📋</div>
+          <h3>End-to-End Pipeline &amp; Tracking</h3>
+          <p>Visual Kanban board moving jobs from discovery to offer stage alongside recruiter email status tagging, Google Sheets CSV/webhook sync, and activity logs.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">⚡</div>
+          <h3>Live Job API Integration</h3>
+          <p>Connects to the open Arbeitnow job board API via Axios, deduplicates incoming listings, scores them automatically, and falls back gracefully if offline.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">✉️</div>
+          <h3>Outreach &amp; Multi-Channel Alerts</h3>
+          <p>Dispatches personalized emails via Nodemailer SMTP or 1-click Gmail Web compose links, paired with WhatsApp alerts via simulator, CallMeBot, Meta Cloud, or Twilio.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">🔄</div>
+          <h3>n8n &amp; Cron Automation</h3>
+          <p>Includes scheduled background scans powered by <code>node-cron</code> plus two exportable n8n workflow definitions for cloud-scale automation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Deep Dive -->
+    <section id="deep-dive">
+      <div class="section-head">
+        <h2>Interactive Module Walkthrough</h2>
+        <p>Click any module below to see its engineering responsibility and key implementation files.</p>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="matcher">AI Matcher</button>
+        <button class="tab-btn" data-tab="interview">Mock Interview</button>
+        <button class="tab-btn" data-tab="outreach">Cold Email &amp; WhatsApp</button>
+        <button class="tab-btn" data-tab="autofill">ATS Packet &amp; AutoFill</button>
+        <button class="tab-btn" data-tab="automation">Scheduler &amp; n8n</button>
+      </div>
+
+      <div class="tab-panel active" id="tab-matcher">
+        <div>
+          <h3>Hybrid AI Matching &amp; Gap Analysis</h3>
+          <p>Computes weighted compatibility scores across technical/support roles, required skills, and location preferences — with optional plug-in support for OpenAI/Anthropic APIs.</p>
+          <ul>
+            <li>Detects Frontend vs. Customer Support vs. General Tech roles automatically.</li>
+            <li>Highlights matched skills and surfaces concrete gap recommendations (e.g., TypeScript, Next.js, CRM tools).</li>
+            <li>Generates role-specific cover letters and short cold pitches ready to send.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">server/services/aiMatcher.js</span>
+            <span class="tag">server/services/liveJobService.js</span>
+          </div>
+        </div>
+        <div class="code-box">// Sample evaluation output
+{
+  "score": 92,
+  "matchedSkills": ["React.js", "JavaScript (ES6+)", "REST APIs"],
+  "missingSkills": ["TypeScript"],
+  "matchReasons": [
+    "Strong React.js & UI overlap",
+    "Matches preferred location: Noida / Remote"
+  ]
+}</div>
+      </div>
+
+      <div class="tab-panel" id="tab-interview">
+        <div>
+          <h3>Interactive Voice Mock Interview Coach</h3>
+          <p>Helps candidates rehearse technical and behavioral rounds directly in the browser without external dependencies.</p>
+          <ul>
+            <li>Three dedicated tracks: React/Frontend, Customer Support (SLA &amp; de-escalation), and HR Screening.</li>
+            <li>Evaluates spoken or typed answers against curated domain keywords.</li>
+            <li>Returns score out of 10, strengths, missing keywords, and an ideal model answer.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">server/services/mockInterview.js</span>
+            <span class="tag">client/src/components/VoiceAssistant.jsx</span>
+          </div>
+        </div>
+        <div class="code-box">// Tracks supported
+- frontend: useEffect cleanup, Event Loop,
+            React performance, Flex vs Grid
+- customerSupport: de-escalation, SLA triage,
+                   non-technical explanations
+- hr: intro pitch, ownership, growth goals</div>
+      </div>
+
+      <div class="tab-panel" id="tab-outreach">
+        <div>
+          <h3>Cold Email Dispatcher &amp; WhatsApp Alert Adapters</h3>
+          <p>Designed with a clean provider-adapter pattern so the app works immediately in local demo mode and upgrades seamlessly to production providers.</p>
+          <ul>
+            <li>Nodemailer SMTP dispatch with optional Gmail App Password + 1-click Gmail Web Compose URL fallback.</li>
+            <li>WhatsApp adapter supports Simulator, <code>wa.me</code> links, CallMeBot, Meta Cloud API, and Twilio.</li>
+            <li>Recruiter email classifier tags incoming updates (Interview, Assessment, Shortlisted, Rejection).</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">server/services/emailSender.js</span>
+            <span class="tag">server/services/whatsappService.js</span>
+            <span class="tag">server/services/emailTracker.js</span>
+          </div>
+        </div>
+        <div class="code-box">// Supported WhatsApp providers
+"whatsapp": {
+  "provider": "simulator" | "callmebot" | "metaCloudApi" | "twilio",
+  "webhookUrl": "optional-custom-webhook"
+}</div>
+      </div>
+
+      <div class="tab-panel" id="tab-autofill">
+        <div>
+          <h3>ATS-Friendly Resume Studio &amp; Browser AutoFill</h3>
+          <p>Speeds up repetitive portal applications across LinkedIn Easy Apply, Naukri, Indeed, Lever, and Google Forms.</p>
+          <ul>
+            <li>Company-tailored resume packets with print-ready CSS (`window.print()`) PDF export.</li>
+            <li>One-click plain-text copy tailored for strict ATS application parsers.</li>
+            <li>Universal drag-to-bookmark-bar JavaScript bookmarklet + instant field copy cards.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">ApplicationPacketModal.jsx</span>
+            <span class="tag">AutofillToolkit.jsx</span>
+          </div>
+        </div>
+        <div class="code-box">// Bookmarklet actions
+1. Detects visible form inputs by name/label
+2. Maps Name, Email, Phone, Location, CTC,
+   Notice Period &amp; Portfolio links
+3. Highlights filled fields for review</div>
+      </div>
+
+      <div class="tab-panel" id="tab-automation">
+        <div>
+          <h3>Cron Scheduler, Sheets Sync &amp; n8n Workflows</h3>
+          <p>Automates recurring scanning and reporting so job tracking stays up-to-date hands-free.</p>
+          <ul>
+            <li><code>node-cron</code> background scheduler triggers periodic scans and logs every action.</li>
+            <li>Exports structured CSV reports and supports Google Sheets webhook sync.</li>
+            <li>Ships with two ready-to-import n8n workflow JSONs for cloud orchestration.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">server/services/scheduler.js</span>
+            <span class="tag">server/services/sheetsSync.js</span>
+            <span class="tag">n8n/*.json</span>
+          </div>
+        </div>
+        <div class="code-box">// n8n workflow artifacts
+n8n/job_agent_cloud_workflow.json
+n8n/job_agent_n8n_workflow.json
+
+// Windows 1-click runner
+start-app.bat  |  npm run dev</div>
+      </div>
+    </section>
+
+    <!-- Architecture -->
+    <section id="architecture">
+      <div class="section-head">
+        <h2>End-to-End Request Flow</h2>
+        <p>Clean separation between the React dashboard, modular Express services, persistence layer, and external integrations.</p>
+      </div>
+      <div class="flow">
+        <div class="flow-step">
+          <div class="step-num">Step 01</div>
+          <h4>Discover &amp; Ingest</h4>
+          <p>Scheduled <code>node-cron</code> scans and live Arbeitnow API fetches pull fresh opportunities and deduplicate them.</p>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">Step 02</div>
+          <h4>Score &amp; Tailor</h4>
+          <p><code>aiMatcher.js</code> evaluates role fit, computes match score, identifies gaps, and prepares cover letter &amp; pitch.</p>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">Step 03</div>
+          <h4>Approve &amp; Outreach</h4>
+          <p>User reviews in Kanban/Cards, approves applications, exports ATS packet, and sends SMTP/Gmail cold emails.</p>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">Step 04</div>
+          <h4>Notify &amp; Prepare</h4>
+          <p>Dispatches WhatsApp alerts, tracks recruiter replies, syncs to Sheets/n8n, and runs voice mock interview drills.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sample Pipeline -->
+    <section id="pipeline">
+      <div class="section-head">
+        <h2>Visual Kanban Pipeline Concept</h2>
+        <p>Representative sample layout showing how candidates track opportunities from discovery through offer.</p>
+      </div>
+      <div class="kanban-preview">
+        <div class="col">
+          <div class="col-title"><span>Discovered</span><span>1</span></div>
+          <div class="mini-job">
+            <strong>Frontend Developer</strong>
+            <span>Arbeitnow · Remote</span><br />
+            <span class="score-pill">89% Match</span>
+          </div>
+        </div>
+        <div class="col">
+          <div class="col-title"><span>Applied</span><span>1</span></div>
+          <div class="mini-job">
+            <strong>Junior React Developer</strong>
+            <span>LinkedIn · Delhi NCR</span><br />
+            <span class="score-pill">94% Match</span>
+          </div>
+        </div>
+        <div class="col">
+          <div class="col-title"><span>Shortlisted</span><span>1</span></div>
+          <div class="mini-job">
+            <strong>Technical Support Eng.</strong>
+            <span>Naukri · Noida</span><br />
+            <span class="score-pill">91% Match</span>
+          </div>
+        </div>
+        <div class="col">
+          <div class="col-title"><span>Interview</span><span>1</span></div>
+          <div class="mini-job">
+            <strong>Customer Support Spec.</strong>
+            <span>Indeed · Hybrid</span><br />
+            <span class="score-pill">88% Match</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="stack">
+      <div class="section-head">
+        <h2>Technology Stack &amp; Security Practices</h2>
+      </div>
+      <div class="tech-wrap">
+        <div class="tech-box">
+          <h3>Frontend &amp; UX</h3>
+          <div class="tag-row">
+            <span class="tag">React 19</span>
+            <span class="tag">Vite 8</span>
+            <span class="tag">Lucide Icons</span>
+            <span class="tag">CSS3 Responsive Grid</span>
+            <span class="tag">Web Speech API</span>
+            <span class="tag">ATS Print CSS</span>
+          </div>
+        </div>
+        <div class="tech-box">
+          <h3>Backend &amp; Integrations</h3>
+          <div class="tag-row">
+            <span class="tag">Node.js</span>
+            <span class="tag">Express 4</span>
+            <span class="tag">Axios</span>
+            <span class="tag">Nodemailer</span>
+            <span class="tag">node-cron</span>
+            <span class="tag">n8n Workflows</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top: 14px; color: var(--subtle); font-size: 0.9rem;">
+        🔒 <strong>Repo Hygiene:</strong> Sensitive settings, API keys, sent email logs, and runtime notifications are excluded via <code>.gitignore</code>. A clean template is provided at <code>server/data/settings.example.json</code>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div>
+      Built by <strong>Md Mehrab Ali</strong> · B.Tech CSE Graduate ·
+      <a href="https://github.com/mehrabali2001" target="_blank" rel="noopener" style="color: var(--muted);">github.com/mehrabali2001</a>
+    </div>
+    <div>
+      <a href="https://github.com/mehrabali2001/autojob-ai-agent" target="_blank" rel="noopener" style="color: var(--accent);">Source Code &amp; Setup Guide →</a>
+    </div>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.tab-panel');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        panels.forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

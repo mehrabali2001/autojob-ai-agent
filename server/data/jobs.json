@@ -1,0 +1,822 @@
+[
+  {
+    "id": "job-zomato-frontend-fresher-gurgaon",
+    "title": "Junior Frontend Developer (React.js)",
+    "company": "Zomato",
+    "location": "Gurgaon / Delhi NCR",
+    "state": "Haryana",
+    "portal": "LinkedIn",
+    "salary": "₹7.0 - 9.5 LPA",
+    "experience": "0-1 Years (Freshers Welcome)",
+    "isRemote": false,
+    "description": "Design dynamic food ordering and restaurant discovery interfaces using React.js, modern CSS, and component state management in Gurgaon.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "REST APIs"
+    ],
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Zomato+Frontend+Gurgaon",
+    "discoveredAt": "2026-10-19T10:00:00.000Z",
+    "matchScore": 97,
+    "matchedSkills": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "REST APIs"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Exceptional fit for 1-year experience / fresher frontend candidate in Gurgaon.",
+      "Hands-on React.js and modern JavaScript capabilities.",
+      "B.Tech CSE degree."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Zomato,\n\nI am thrilled to apply for the Junior Frontend Developer position in Gurgaon. As a B.Tech CSE graduate with hands-on expertise in React.js, modern JavaScript, and responsive UI components, I would love to build hyper-responsive food discovery interfaces at Zomato.\n\nWarm regards,\nMd Mehrab Ali\n+91 XXXXXXXXXX | candidate@example.com",
+    "quickColdPitch": "Hi Zomato Talent Acquisition, B.Tech CSE fresher/1-year developer proficient in React.js and modern web UI seeking to join your frontend team in Gurgaon!",
+    "status": "applied",
+    "notes": "",
+    "appliedAt": "2026-10-19T18:40:25.839Z"
+  },
+  {
+    "id": "job-swiggy-associate-frontend-blr",
+    "title": "Associate UI / Frontend Engineer",
+    "company": "Swiggy",
+    "location": "Bangalore / Remote (Pan-India)",
+    "state": "Karnataka",
+    "portal": "Naukri",
+    "salary": "₹8.0 - 11.0 LPA",
+    "experience": "0-1 Years (Freshers Welcome)",
+    "isRemote": true,
+    "description": "Develop high-performance consumer storefront components and live tracking widgets in React.js and Tailwind CSS.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "REST APIs"
+    ],
+    "applyUrl": "https://www.naukri.com/swiggy-frontend-jobs-bangalore",
+    "discoveredAt": "2026-10-19T10:00:00.000Z",
+    "matchScore": 96,
+    "matchedSkills": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "REST APIs"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "High match for React and remote pan-India opportunity.",
+      "Welcomes freshers and 0-1 year experience B.Tech graduates."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Swiggy,\n\nI am writing to express my strong enthusiasm for the Associate UI Engineer role. As a B.Tech Computer Science graduate passionate about consumer tech and React.js UI performance, I am eager to contribute immediately.\n\nWarm regards,\nMd Mehrab Ali\n+91 XXXXXXXXXX | candidate@example.com",
+    "quickColdPitch": "Hi Swiggy Hiring Team, B.Tech CSE developer with solid React.js and modern frontend skills eager to craft world-class delivery interfaces!",
+    "status": "applied",
+    "notes": "",
+    "appliedAt": "2026-10-19T18:40:25.859Z"
+  },
+  {
+    "id": "job-policybazaar-frontend-develope-amgb",
+    "title": "Frontend Developer (React / Next.js)",
+    "company": "PolicyBazaar",
+    "location": "Gurgaon / Noida",
+    "portal": "Naukri",
+    "salary": "₹6.5 - 9.0 LPA",
+    "experience": "1-2 Years",
+    "isRemote": false,
+    "description": "Help build high-converting insurance comparison web portals. Fast-paced environment using React, JavaScript, and responsive design systems.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Responsive Web Design",
+      "REST APIs"
+    ],
+    "applyUrl": "https://www.naukri.com/policybazaar-frontend-jobs",
+    "discoveredAt": "2026-10-18T09:22:50.027Z",
+    "matchScore": 95,
+    "matchedSkills": [
+      "React.js",
+      "HTML5",
+      "CSS3",
+      "REST APIs",
+      "Responsive Web Design"
+    ],
+    "missingSkills": [
+      "Next.js"
+    ],
+    "matchReasons": [
+      "Strong overlap with your React.js and modern JavaScript capabilities.",
+      "B.Tech CSE degree satisfies technical evaluation requirements.",
+      "Target location matches your preference (Gurgaon / Noida)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at PolicyBazaar,\n\nI am writing to express my enthusiastic interest in the Frontend Developer (React / Next.js) position. As a B.Tech Computer Science graduate with hands-on experience in modern frontend technologies including React.js, JavaScript (ES6+), and responsive web applications, I am confident in my ability to deliver immediate value to PolicyBazaar.\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values React.js, HTML5, CSS3, which aligns directly with my practical project and support track record in Gurgaon / Noida.\n\nI look forward to discussing how my technical foundation and dedication can support PolicyBazaar's growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in React.js & HTML5. I would love to contribute to PolicyBazaar as a Frontend Developer (React / Next.js). My resume is attached for your review!",
+    "status": "interview",
+    "appliedAt": "2026-10-18T09:30:45.192Z",
+    "notes": "",
+    "interviewDate": "2026-10-18T09:23:14.974Z"
+  },
+  {
+    "id": "job-zepto-customer-support---opera-amg9",
+    "title": "Customer Support & Operations Associate",
+    "company": "Zepto",
+    "location": "Delhi NCR / Noida",
+    "portal": "LinkedIn",
+    "salary": "₹4.0 - 5.5 LPA",
+    "experience": "0-2 Years",
+    "isRemote": false,
+    "description": "Deliver real-time customer query resolution for high-speed delivery service. Handle order tracking, escalation resolution, and CRM ticket documentation.",
+    "skillsRequired": [
+      "Customer Support",
+      "CRM",
+      "Chat Support",
+      "Problem Solving",
+      "SLA Management"
+    ],
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Customer+Support+Zepto",
+    "discoveredAt": "2026-10-18T09:22:50.025Z",
+    "matchScore": 87,
+    "matchedSkills": [
+      "Customer Relationship Management (CRM)",
+      "Ticket Escalation & Resolution",
+      "SLA Management"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Matches your customer relationship, ticketing & problem-solving background.",
+      "Excellent communication and tech-savviness provide high edge over general applicants.",
+      "Target location matches your preference (Delhi NCR / Noida)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Zepto,\n\nI am writing to express my enthusiastic interest in the Customer Support & Operations Associate position. As a B.Tech Computer Science graduate with hands-on experience in high-impact customer support, issue diagnosis, and CRM ticketing resolution, I am confident in my ability to deliver immediate value to Zepto.\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values Customer Relationship Management (CRM), Ticket Escalation & Resolution, SLA Management, which aligns directly with my practical project and support track record in Delhi NCR / Noida.\n\nI look forward to discussing how my technical foundation and dedication can support Zepto's growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in Customer Relationship Management (CRM) & Ticket Escalation & Resolution. I would love to contribute to Zepto as a Customer Support & Operations Associate. My resume is attached for your review!",
+    "status": "interview",
+    "appliedAt": "2026-10-18T09:32:10.733Z",
+    "notes": ""
+  },
+  {
+    "id": "job-tech-mahindra-frontend-develop-amg7",
+    "title": "Frontend Developer - Web Apps",
+    "company": "Tech Mahindra",
+    "location": "Noida, Sector 62",
+    "portal": "Indeed",
+    "salary": "₹5.5 - 7.5 LPA",
+    "experience": "1-3 Years",
+    "isRemote": false,
+    "description": "Develop enterprise web applications using React, HTML5, Bootstrap/Tailwind, and modern Javascript. B.Tech CSE required with good problem solving abilities.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "REST APIs",
+      "Git"
+    ],
+    "applyUrl": "https://in.indeed.com/jobs?q=Frontend+Developer&l=Noida",
+    "discoveredAt": "2026-10-18T09:22:50.023Z",
+    "matchScore": 95,
+    "matchedSkills": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "REST APIs"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Strong overlap with your React.js and modern JavaScript capabilities.",
+      "B.Tech CSE degree satisfies technical evaluation requirements.",
+      "Target location matches your preference (Noida, Sector 62)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Tech Mahindra,\n\nI am writing to express my enthusiastic interest in the Frontend Developer - Web Apps position. As a B.Tech Computer Science graduate with hands-on experience in modern frontend technologies including React.js, JavaScript (ES6+), and responsive web applications, I am confident in my ability to deliver immediate value to Tech Mahindra.\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values React.js, JavaScript (ES6+), HTML5, which aligns directly with my practical project and support track record in Noida, Sector 62.\n\nI look forward to discussing how my technical foundation and dedication can support Tech Mahindra's growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in React.js & JavaScript (ES6+). I would love to contribute to Tech Mahindra as a Frontend Developer - Web Apps. My resume is attached for your review!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:25.886Z",
+    "notes": ""
+  },
+  {
+    "id": "job-concentrix-technical-customer--amg5",
+    "title": "Technical Customer Support Executive (Voice/Chat)",
+    "company": "Concentrix",
+    "location": "Noida, Sector 62",
+    "portal": "Apna",
+    "salary": "₹3.6 - 5.0 LPA",
+    "experience": "0-2 Years",
+    "isRemote": false,
+    "description": "Provide high quality support across phone and live chat channels. Answer product inquiries, diagnose user issues, and document tickets in CRM.",
+    "skillsRequired": [
+      "Customer Support",
+      "CRM",
+      "Email & Chat Support",
+      "Ticketing",
+      "Communication"
+    ],
+    "applyUrl": "https://apna.co/jobs/customer-support-jobs-in-noida",
+    "discoveredAt": "2026-10-18T09:22:50.021Z",
+    "matchScore": 87,
+    "matchedSkills": [
+      "Customer Relationship Management (CRM)",
+      "Ticket Escalation & Resolution",
+      "Email & Chat Support"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Matches your customer relationship, ticketing & problem-solving background.",
+      "Excellent communication and tech-savviness provide high edge over general applicants.",
+      "Target location matches your preference (Noida, Sector 62)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Concentrix,\n\nI am writing to express my enthusiastic interest in the Technical Customer Support Executive (Voice/Chat) position. As a B.Tech Computer Science graduate with hands-on experience in high-impact customer support, issue diagnosis, and CRM ticketing resolution, I am confident in my ability to deliver immediate value to Concentrix.\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values Customer Relationship Management (CRM), Ticket Escalation & Resolution, Email & Chat Support, which aligns directly with my practical project and support track record in Noida, Sector 62.\n\nI look forward to discussing how my technical foundation and dedication can support Concentrix's growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in Customer Relationship Management (CRM) & Ticket Escalation & Resolution. I would love to contribute to Concentrix as a Technical Customer Support Executive (Voice/Chat). My resume is attached for your review!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:25.912Z",
+    "notes": ""
+  },
+  {
+    "id": "job-urban-company-react-js-develop-amg4",
+    "title": "React.js Developer - UI/UX Specialist",
+    "company": "Urban Company",
+    "location": "Gurgaon / Delhi NCR",
+    "portal": "LinkedIn",
+    "salary": "₹8.0 - 11.0 LPA",
+    "experience": "1-3 Years",
+    "isRemote": false,
+    "description": "Craft modern, accessible, and fast web interfaces for service partner portals. Work closely with product designers and backend engineers to connect REST endpoints.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript",
+      "CSS3",
+      "REST APIs",
+      "State Management",
+      "Git"
+    ],
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=React+Developer+Urban+Company",
+    "discoveredAt": "2026-10-18T09:22:50.020Z",
+    "matchScore": 87,
+    "matchedSkills": [
+      "React.js",
+      "CSS3",
+      "REST APIs"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Strong overlap with your React.js and modern JavaScript capabilities.",
+      "B.Tech CSE degree satisfies technical evaluation requirements.",
+      "Target location matches your preference (Gurgaon / Delhi NCR)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Urban Company,\n\nI am writing to express my enthusiastic interest in the React.js Developer - UI/UX Specialist position. As a B.Tech Computer Science graduate with hands-on experience in modern frontend technologies including React.js, JavaScript (ES6+), and responsive web applications, I am confident in my ability to deliver immediate value to Urban Company.\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values React.js, CSS3, REST APIs, which aligns directly with my practical project and support track record in Gurgaon / Delhi NCR.\n\nI look forward to discussing how my technical foundation and dedication can support Urban Company's growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in React.js & CSS3. I would love to contribute to Urban Company as a React.js Developer - UI/UX Specialist. My resume is attached for your review!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:25.931Z",
+    "notes": ""
+  },
+  {
+    "id": "job-teleperformance-associate-cust-amg2",
+    "title": "Associate Customer Support Representative",
+    "company": "Teleperformance",
+    "location": "Delhi NCR / Noida",
+    "portal": "Apna",
+    "salary": "₹3.5 - 4.8 LPA",
+    "experience": "0-1 Years (Freshers Welcome)",
+    "isRemote": false,
+    "description": "Handling customer queries, troubleshooting basic service concerns, logging support tickets, and ensuring SLA adherence. Immediate joiners with good English communication preferred.",
+    "skillsRequired": [
+      "Voice & Non-Voice Support",
+      "Customer Support",
+      "Troubleshooting",
+      "Active Listening"
+    ],
+    "applyUrl": "https://apna.co/jobs/customer-support-jobs-in-delhi-ncr",
+    "discoveredAt": "2026-10-18T09:22:50.018Z",
+    "matchScore": 83,
+    "matchedSkills": [
+      "Voice & Non-Voice Support",
+      "Ticket Escalation & Resolution"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Matches your customer relationship, ticketing & problem-solving background.",
+      "Excellent communication and tech-savviness provide high edge over general applicants.",
+      "Target location matches your preference (Delhi NCR / Noida)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Teleperformance,\n\nI am writing to express my enthusiastic interest in the Associate Customer Support Representative position. As a B.Tech Computer Science graduate with hands-on experience in high-impact customer support, issue diagnosis, and CRM ticketing resolution, I am confident in my ability to deliver immediate value to Teleperformance.\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values Voice & Non-Voice Support, Ticket Escalation & Resolution, which aligns directly with my practical project and support track record in Delhi NCR / Noida.\n\nI look forward to discussing how my technical foundation and dedication can support Teleperformance's growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in Voice & Non-Voice Support & Ticket Escalation & Resolution. I would love to contribute to Teleperformance as a Associate Customer Support Representative. My resume is attached for your review!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:25.951Z",
+    "notes": ""
+  },
+  {
+    "id": "job-info-edge--naukri-com--custome-amg0",
+    "title": "Customer Success & Client Support Specialist",
+    "company": "Info Edge (Naukri.com)",
+    "location": "Noida, Sector 132",
+    "portal": "Naukri",
+    "salary": "₹4.5 - 6.2 LPA",
+    "experience": "1-3 Years",
+    "isRemote": false,
+    "description": "Support enterprise recruiters and corporate clients with platform onboarding, product demos, dispute resolution, and CRM ticket management. B.Tech degree holders with strong interpersonal skills ideal.",
+    "skillsRequired": [
+      "Customer Relationship Management (CRM)",
+      "Freshdesk",
+      "Email & Chat Support",
+      "Client Communication",
+      "Problem Solving"
+    ],
+    "applyUrl": "https://www.naukri.com/jobs-in-noida",
+    "discoveredAt": "2026-10-18T09:22:50.016Z",
+    "matchScore": 87,
+    "matchedSkills": [
+      "Customer Relationship Management (CRM)",
+      "Ticket Escalation & Resolution",
+      "Email & Chat Support"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Matches your customer relationship, ticketing & problem-solving background.",
+      "Excellent communication and tech-savviness provide high edge over general applicants.",
+      "Target location matches your preference (Noida, Sector 132)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Info Edge (Naukri.com),\n\nI am writing to express my enthusiastic interest in the Customer Success & Client Support Specialist position. As a B.Tech Computer Science graduate with hands-on experience in high-impact customer support, issue diagnosis, and CRM ticketing resolution, I am confident in my ability to deliver immediate value to Info Edge (Naukri.com).\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values Customer Relationship Management (CRM), Ticket Escalation & Resolution, Email & Chat Support, which aligns directly with my practical project and support track record in Noida, Sector 132.\n\nI look forward to discussing how my technical foundation and dedication can support Info Edge (Naukri.com)'s growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in Customer Relationship Management (CRM) & Ticket Escalation & Resolution. I would love to contribute to Info Edge (Naukri.com) as a Customer Success & Client Support Specialist. My resume is attached for your review!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:25.967Z",
+    "notes": ""
+  },
+  {
+    "id": "job-kredx-junior-frontend-engineer-amfy",
+    "title": "Junior Frontend Engineer (Remote)",
+    "company": "KredX",
+    "location": "Remote (India)",
+    "portal": "LinkedIn",
+    "salary": "₹6.5 - 9.0 LPA",
+    "experience": "1-2 Years",
+    "isRemote": true,
+    "description": "Remote opportunity for a proactive Frontend Engineer to develop financial dashboard components in React, TypeScript, and Tailwind CSS. Clean coding practices and Git workflow required.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Git & GitHub",
+      "REST APIs"
+    ],
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Frontend+Developer+Remote+India",
+    "discoveredAt": "2026-10-18T09:22:50.014Z",
+    "matchScore": 98,
+    "matchedSkills": [
+      "React.js",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "REST APIs",
+      "Git & GitHub"
+    ],
+    "missingSkills": [
+      "TypeScript"
+    ],
+    "matchReasons": [
+      "Strong overlap with your React.js and modern JavaScript capabilities.",
+      "B.Tech CSE degree satisfies technical evaluation requirements.",
+      "Target location matches your preference (Remote (India))."
+    ],
+    "customCoverLetter": "Dear Hiring Team at KredX,\n\nI am writing to express my enthusiastic interest in the Junior Frontend Engineer (Remote) position. As a B.Tech Computer Science graduate with hands-on experience in modern frontend technologies including React.js, JavaScript (ES6+), and responsive web applications, I am confident in my ability to deliver immediate value to KredX.\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values React.js, HTML5, CSS3, which aligns directly with my practical project and support track record in Remote (India).\n\nI look forward to discussing how my technical foundation and dedication can support KredX's growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in React.js & HTML5. I would love to contribute to KredX as a Junior Frontend Engineer (Remote). My resume is attached for your review!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:25.984Z",
+    "notes": ""
+  },
+  {
+    "id": "job-hcltech-technical-support-spec-amfw",
+    "title": "Technical Support Specialist - Tier 1",
+    "company": "HCLTech",
+    "location": "Noida, Sector 126",
+    "portal": "Naukri",
+    "salary": "₹4.2 - 6.0 LPA",
+    "experience": "0-2 Years",
+    "isRemote": false,
+    "description": "Provide Tier-1 incident management, customer ticket resolution, hardware/software troubleshooting, and CRM updates for global clients. Excellent English communication and analytical mindset required.",
+    "skillsRequired": [
+      "Technical Support",
+      "Incident Troubleshooting",
+      "Zendesk",
+      "SLA Management",
+      "Communication"
+    ],
+    "applyUrl": "https://www.naukri.com/hcl-technical-support-jobs-in-noida",
+    "discoveredAt": "2026-10-18T09:22:50.012Z",
+    "matchScore": 91,
+    "matchedSkills": [
+      "Customer Relationship Management (CRM)",
+      "Ticket Escalation & Resolution",
+      "Incident Troubleshooting",
+      "SLA Management"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Matches your customer relationship, ticketing & problem-solving background.",
+      "Excellent communication and tech-savviness provide high edge over general applicants.",
+      "Target location matches your preference (Noida, Sector 126)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at HCLTech,\n\nI am writing to express my enthusiastic interest in the Technical Support Specialist - Tier 1 position. As a B.Tech Computer Science graduate with hands-on experience in high-impact customer support, issue diagnosis, and CRM ticketing resolution, I am confident in my ability to deliver immediate value to HCLTech.\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values Customer Relationship Management (CRM), Ticket Escalation & Resolution, Incident Troubleshooting, which aligns directly with my practical project and support track record in Noida, Sector 126.\n\nI look forward to discussing how my technical foundation and dedication can support HCLTech's growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in Customer Relationship Management (CRM) & Ticket Escalation & Resolution. I would love to contribute to HCLTech as a Technical Support Specialist - Tier 1. My resume is attached for your review!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.001Z",
+    "notes": ""
+  },
+  {
+    "id": "job-zomato-frontend-web-developer--amfv",
+    "title": "Frontend Web Developer (React / UI)",
+    "company": "Zomato",
+    "location": "Gurgaon / Delhi NCR",
+    "portal": "Indeed",
+    "salary": "₹7.0 - 9.5 LPA",
+    "experience": "1-2 Years",
+    "isRemote": false,
+    "description": "Build delightful customer-facing dining and ordering web applications using React, modern CSS, and component libraries. B.Tech CSE graduates preferred.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "Responsive Web Design",
+      "Tailwind CSS",
+      "Redux"
+    ],
+    "applyUrl": "https://in.indeed.com/jobs?q=frontend+developer&l=Delhi+NCR",
+    "discoveredAt": "2026-10-18T09:22:50.011Z",
+    "matchScore": 91,
+    "matchedSkills": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "Tailwind CSS",
+      "Responsive Web Design"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Strong overlap with your React.js and modern JavaScript capabilities.",
+      "B.Tech CSE degree satisfies technical evaluation requirements.",
+      "Target location matches your preference (Gurgaon / Delhi NCR)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Zomato,\n\nI am writing to express my enthusiastic interest in the Frontend Web Developer (React / UI) position. As a B.Tech Computer Science graduate with hands-on experience in modern frontend technologies including React.js, JavaScript (ES6+), and responsive web applications, I am confident in my ability to deliver immediate value to Zomato.\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values React.js, JavaScript (ES6+), Tailwind CSS, which aligns directly with my practical project and support track record in Gurgaon / Delhi NCR.\n\nI look forward to discussing how my technical foundation and dedication can support Zomato's growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in React.js & JavaScript (ES6+). I would love to contribute to Zomato as a Frontend Web Developer (React / UI). My resume is attached for your review!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.018Z",
+    "notes": ""
+  },
+  {
+    "id": "job-swiggy-customer-support-execut-amft",
+    "title": "Customer Support Executive - Inbound & Chat",
+    "company": "Swiggy",
+    "location": "Noida / Delhi NCR",
+    "portal": "Naukri",
+    "salary": "₹3.8 - 5.2 LPA",
+    "experience": "0-2 Years",
+    "isRemote": false,
+    "description": "Manage customer queries via chat, phone, and ticketing system. Resolve issues regarding order cancellations, payments, and delivery partner coordination. Exceptional communication and problem-solving skills required.",
+    "skillsRequired": [
+      "Customer Support",
+      "CRM",
+      "Chat Support",
+      "Ticketing",
+      "Client Communication"
+    ],
+    "applyUrl": "https://www.naukri.com/customer-support-jobs-in-noida",
+    "discoveredAt": "2026-10-18T09:22:50.009Z",
+    "matchScore": 83,
+    "matchedSkills": [
+      "Customer Relationship Management (CRM)",
+      "Ticket Escalation & Resolution"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Matches your customer relationship, ticketing & problem-solving background.",
+      "Excellent communication and tech-savviness provide high edge over general applicants.",
+      "Target location matches your preference (Noida / Delhi NCR)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Swiggy,\n\nI am writing to express my enthusiastic interest in the Customer Support Executive - Inbound & Chat position. As a B.Tech Computer Science graduate with hands-on experience in high-impact customer support, issue diagnosis, and CRM ticketing resolution, I am confident in my ability to deliver immediate value to Swiggy.\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values Customer Relationship Management (CRM), Ticket Escalation & Resolution, which aligns directly with my practical project and support track record in Noida / Delhi NCR.\n\nI look forward to discussing how my technical foundation and dedication can support Swiggy's growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in Customer Relationship Management (CRM) & Ticket Escalation & Resolution. I would love to contribute to Swiggy as a Customer Support Executive - Inbound & Chat. My resume is attached for your review!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.040Z",
+    "notes": ""
+  },
+  {
+    "id": "job-paytm--one97-communications--r-amfr",
+    "title": "React Frontend Developer",
+    "company": "Paytm (One97 Communications)",
+    "location": "Noida, Sector 5",
+    "portal": "LinkedIn",
+    "salary": "₹6.0 - 8.5 LPA",
+    "experience": "1-3 Years",
+    "isRemote": false,
+    "description": "Looking for a Frontend Developer with solid hands-on experience in React.js, JavaScript (ES6+), HTML5, CSS3, and REST API integration. Will build user interfaces for payment processing and merchant dashboards.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "REST APIs",
+      "Git"
+    ],
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=React+Developer+Paytm+Noida",
+    "discoveredAt": "2026-10-18T09:22:50.007Z",
+    "matchScore": 95,
+    "matchedSkills": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "REST APIs"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Strong overlap with your React.js and modern JavaScript capabilities.",
+      "B.Tech CSE degree satisfies technical evaluation requirements.",
+      "Target location matches your preference (Noida, Sector 5)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Paytm (One97 Communications),\n\nI am writing to express my enthusiastic interest in the React Frontend Developer position. As a B.Tech Computer Science graduate with hands-on experience in modern frontend technologies including React.js, JavaScript (ES6+), and responsive web applications, I am confident in my ability to deliver immediate value to Paytm (One97 Communications).\n\nMy background allows me to combine structured analytical problem-solving with empathetic, high-clarity communication. I noticed that your team values React.js, JavaScript (ES6+), HTML5, which aligns directly with my practical project and support track record in Noida, Sector 5.\n\nI look forward to discussing how my technical foundation and dedication can support Paytm (One97 Communications)'s growth.\n\nWarm regards,\nB.Tech CSE Professional\n+91 9876543210 | candidate.career@gmail.com",
+    "quickColdPitch": "Hi Hiring Manager, I am a B.Tech CSE professional with proven expertise in React.js & JavaScript (ES6+). I would love to contribute to Paytm (One97 Communications) as a React Frontend Developer. My resume is attached for your review!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.091Z",
+    "notes": ""
+  },
+  {
+    "id": "job-flipkart-frontend-engineer-blr",
+    "title": "Frontend Engineer (React / Redux)",
+    "company": "Flipkart",
+    "location": "Bangalore, Karnataka",
+    "state": "Karnataka",
+    "portal": "LinkedIn",
+    "salary": "₹9.0 - 13.5 LPA",
+    "experience": "1-3 Years",
+    "isRemote": false,
+    "description": "Build high-scale e-commerce storefront interfaces using React.js, Redux Toolkit, and performance-optimized CSS. Work with Bengaluru tech team on checkout flows.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "Redux",
+      "HTML5",
+      "CSS3",
+      "REST APIs"
+    ],
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Frontend+Developer+Flipkart+Bangalore",
+    "discoveredAt": "2026-10-19T10:00:00.000Z",
+    "matchScore": 94,
+    "matchedSkills": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "REST APIs"
+    ],
+    "missingSkills": [
+      "Redux"
+    ],
+    "matchReasons": [
+      "Strong alignment with your React.js and modern JavaScript capabilities.",
+      "B.Tech CSE degree satisfies technical requirements.",
+      "Target location matches tier-1 IT hub preference (Bangalore, Karnataka)."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Flipkart,\n\nI am writing to express my enthusiastic interest in the Frontend Engineer (React / Redux) position in Bangalore. As a B.Tech Computer Science graduate with hands-on experience in React.js, responsive web design, and REST APIs, I am excited about contributing to Flipkart storefront experiences.\n\nWarm regards,\nMd Mehrab Ali\n+91 XXXXXXXXXX | candidate@example.com",
+    "quickColdPitch": "Hi Hiring Team at Flipkart, I am a B.Tech CSE professional with proven expertise in React.js and modern web UI. I would love to contribute to Flipkart in Bangalore. Resume attached!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.109Z",
+    "notes": ""
+  },
+  {
+    "id": "job-razorpay-ui-developer-blr",
+    "title": "UI Engineer - Checkout & Payments",
+    "company": "Razorpay",
+    "location": "Bangalore, Karnataka",
+    "state": "Karnataka",
+    "portal": "Naukri",
+    "salary": "₹8.5 - 12.0 LPA",
+    "experience": "1-2 Years",
+    "isRemote": false,
+    "description": "Craft frictionless payment interfaces and merchant dashboard components using React, modern CSS, and component libraries.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Git",
+      "REST APIs"
+    ],
+    "applyUrl": "https://www.naukri.com/razorpay-frontend-jobs-in-bangalore",
+    "discoveredAt": "2026-10-19T10:00:00.000Z",
+    "matchScore": 96,
+    "matchedSkills": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "REST APIs"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Excellent match with your frontend development profile.",
+      "B.Tech CSE degree.",
+      "High-growth fintech role in Bangalore."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Razorpay,\n\nI am excited to apply for the UI Engineer role in Bangalore. Having built responsive web applications with React.js and REST endpoints, I admire Razorpay clean developer ethos.\n\nWarm regards,\nMd Mehrab Ali\n+91 XXXXXXXXXX | candidate@example.com",
+    "quickColdPitch": "Hi Razorpay Hiring Team, B.Tech CSE graduate with strong hands-on React.js skills seeking to build seamless checkout experiences in Bangalore. Let connect!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.127Z",
+    "notes": ""
+  },
+  {
+    "id": "job-cognizant-tech-support-hyd",
+    "title": "Technical Support & Operations Specialist",
+    "company": "Cognizant",
+    "location": "Hyderabad, Telangana",
+    "state": "Telangana",
+    "portal": "Naukri",
+    "salary": "₹4.5 - 6.0 LPA",
+    "experience": "0-2 Years",
+    "isRemote": false,
+    "description": "Deliver technical customer query diagnosis, CRM ticket documentation, and SLA compliance support for enterprise technology clients in Hyderabad.",
+    "skillsRequired": [
+      "Customer Support",
+      "CRM",
+      "Email & Chat Support",
+      "Troubleshooting",
+      "SLA Management"
+    ],
+    "applyUrl": "https://www.naukri.com/cognizant-customer-support-jobs-in-hyderabad",
+    "discoveredAt": "2026-10-19T10:00:00.000Z",
+    "matchScore": 89,
+    "matchedSkills": [
+      "Customer Relationship Management (CRM)",
+      "Ticket Escalation & Resolution",
+      "Email & Chat Support"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Direct match with your customer support and ticketing resolution background.",
+      "Excellent communication.",
+      "Immediate joining opportunity in Hyderabad."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Cognizant,\n\nI am writing to express my interest in the Technical Support Specialist role in Hyderabad. My background combining a B.Tech CSE education with practical customer resolution and CRM ticketing experience enables me to resolve issues promptly.\n\nWarm regards,\nMd Mehrab Ali\n+91 XXXXXXXXXX | candidate@example.com",
+    "quickColdPitch": "Hi Cognizant Hiring Team, tech-savvy B.Tech CSE professional with hands-on CRM support experience eager to contribute in Hyderabad. Resume attached!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.146Z",
+    "notes": ""
+  },
+  {
+    "id": "job-microsoft-frontend-hyd",
+    "title": "Associate Frontend Developer - Cloud Web Apps",
+    "company": "Microsoft India",
+    "location": "Hyderabad, Telangana",
+    "state": "Telangana",
+    "portal": "LinkedIn",
+    "salary": "₹12.0 - 16.0 LPA",
+    "experience": "1-3 Years",
+    "isRemote": false,
+    "description": "Work on Microsoft cloud web portals and partner tools using React.js, TypeScript, and modern design systems at Hyderabad IDC.",
+    "skillsRequired": [
+      "React.js",
+      "TypeScript",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Git"
+    ],
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Microsoft+Frontend+Hyderabad",
+    "discoveredAt": "2026-10-19T10:00:00.000Z",
+    "matchScore": 92,
+    "matchedSkills": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Git"
+    ],
+    "missingSkills": [
+      "TypeScript"
+    ],
+    "matchReasons": [
+      "Strong foundational skills in modern web application development.",
+      "B.Tech CSE degree.",
+      "Hyderabad IDC cloud engineering hub."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Microsoft India,\n\nI am honored to submit my application for the Associate Frontend Developer position in Hyderabad. As a B.Tech CSE graduate proficient in React and web standards, I look forward to contributing to user-centric cloud interfaces.\n\nWarm regards,\nMd Mehrab Ali\n+91 XXXXXXXXXX | candidate@example.com",
+    "quickColdPitch": "Hi Microsoft India Talent Team, B.Tech CSE graduate skilled in React.js and modern web UI eager to build world-class cloud portals in Hyderabad.",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.166Z",
+    "notes": ""
+  },
+  {
+    "id": "job-tcs-support-pune",
+    "title": "Technical Customer Support & Service Desk Analyst",
+    "company": "Tata Consultancy Services (TCS)",
+    "location": "Pune, Maharashtra",
+    "state": "Maharashtra",
+    "portal": "Apna",
+    "salary": "₹4.2 - 5.8 LPA",
+    "experience": "0-2 Years",
+    "isRemote": false,
+    "description": "Support enterprise IT clients with incident resolution, CRM ticketing, and technical query troubleshooting at TCS Hinjewadi campus, Pune.",
+    "skillsRequired": [
+      "Customer Support",
+      "Troubleshooting",
+      "CRM Ticketing",
+      "Voice & Non-Voice Support"
+    ],
+    "applyUrl": "https://apna.co/jobs/technical-support-jobs-in-pune",
+    "discoveredAt": "2026-10-19T10:00:00.000Z",
+    "matchScore": 88,
+    "matchedSkills": [
+      "Voice & Non-Voice Support",
+      "Ticket Escalation & Resolution",
+      "Incident Troubleshooting"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Strong match for customer problem-solving and CRM operations in Pune."
+    ],
+    "customCoverLetter": "Dear Hiring Team at TCS,\n\nI am pleased to apply for the Technical Customer Support position at TCS Pune. My technical CSE background paired with customer de-escalation skills makes me well-suited for this role.\n\nWarm regards,\nMd Mehrab Ali\n+91 XXXXXXXXXX | candidate@example.com",
+    "quickColdPitch": "Hi TCS Recruitment, B.Tech CSE candidate with practical CRM support expertise seeking to join TCS Pune. Ready for immediate onboarding!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.186Z",
+    "notes": ""
+  },
+  {
+    "id": "job-jio-react-mumbai",
+    "title": "React Frontend Developer - JioFiber Portals",
+    "company": "Jio (Reliance Jio)",
+    "location": "Navi Mumbai / Mumbai, Maharashtra",
+    "state": "Maharashtra",
+    "portal": "Indeed",
+    "salary": "₹6.5 - 8.5 LPA",
+    "experience": "1-3 Years",
+    "isRemote": false,
+    "description": "Develop responsive customer account and broadband connection dashboards in React.js, JavaScript, and Tailwind CSS at Reliance Corporate Park, Navi Mumbai.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "REST APIs"
+    ],
+    "applyUrl": "https://in.indeed.com/jobs?q=react+developer&l=Mumbai",
+    "discoveredAt": "2026-10-19T10:00:00.000Z",
+    "matchScore": 93,
+    "matchedSkills": [
+      "React.js",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "REST APIs"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "Great fit for React frontend architecture in Mumbai tech center."
+    ],
+    "customCoverLetter": "Dear Hiring Team at Reliance Jio,\n\nI am excited to apply for the React Frontend Developer role in Navi Mumbai. My strong grounding in React.js and modern JS allows me to build robust consumer web apps.\n\nWarm regards,\nMd Mehrab Ali\n+91 XXXXXXXXXX | candidate@example.com",
+    "quickColdPitch": "Hi Jio Talent Acquisition, B.Tech CSE graduate with hands-on React development experience looking to join Jio web engineering in Mumbai!",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.225Z",
+    "notes": ""
+  },
+  {
+    "id": "job-browserstack-junior-remote",
+    "title": "Junior Frontend Engineer (React / UI)",
+    "company": "BrowserStack",
+    "location": "Remote (Pan-India) / Mumbai",
+    "state": "Remote / Pan-India",
+    "portal": "LinkedIn",
+    "salary": "₹8.0 - 11.5 LPA",
+    "experience": "1-2 Years",
+    "isRemote": true,
+    "description": "Join a world-class remote engineering team building developer productivity testing dashboards using React.js and TypeScript. Work from anywhere in India.",
+    "skillsRequired": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "REST APIs",
+      "Git"
+    ],
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=BrowserStack+Frontend+Remote",
+    "discoveredAt": "2026-10-19T10:00:00.000Z",
+    "matchScore": 95,
+    "matchedSkills": [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "REST APIs",
+      "Git"
+    ],
+    "missingSkills": [],
+    "matchReasons": [
+      "High overlap with React, Remote India opportunity, top-tier engineering culture."
+    ],
+    "customCoverLetter": "Dear Hiring Team at BrowserStack,\n\nI am thrilled to apply for the Junior Frontend Engineer remote position. As a developer passionate about clean interfaces and developer tooling, I would love to contribute to BrowserStack.\n\nWarm regards,\nMd Mehrab Ali\n+91 XXXXXXXXXX | candidate@example.com",
+    "quickColdPitch": "Hi BrowserStack Hiring Team, B.Tech CSE developer with solid React and web UI skills seeking to join your remote Pan-India engineering team.",
+    "status": "applied",
+    "appliedAt": "2026-10-19T18:40:26.249Z",
+    "notes": ""
+  }
+]

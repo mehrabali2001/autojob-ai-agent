@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+dist/
+client/dist/
+client/dist-ssr/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Runtime personal data & logs (kept local, never pushed)
+server/data/settings.json
+server/data/profile.json
+server/data/agent_logs.json
+server/data/cold_emails.json
+server/data/email_logs.json
+server/data/notifications.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

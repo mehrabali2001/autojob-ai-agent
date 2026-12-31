@@ -1,0 +1,57 @@
+{
+  "scheduler": {
+    "enabled": true,
+    "intervalMinutes": 60,
+    "autoScanOnStart": true
+  },
+  "user": {
+    "name": "Your Name",
+    "email": "your-email@example.com",
+    "phone": "+91XXXXXXXXXX"
+  },
+  "emailDispatcher": {
+    "senderEmail": "your-email@example.com",
+    "senderName": "Your Name",
+    "gmailAppPassword": "",
+    "smtpHost": "smtp.gmail.com",
+    "smtpPort": 465,
+    "smtpSecure": true,
+    "ccSelf": true
+  },
+  "whatsapp": {
+    "provider": "simulator",
+    "targetPhone": "+91XXXXXXXXXX",
+    "callmebot": {
+      "apiKey": "",
+      "phone": ""
+    },
+    "metaCloudApi": {
+      "phoneNumberId": "",
+      "accessToken": "",
+      "templateName": "job_application_alert"
+    },
+    "twilio": {
+      "accountSid": "",
+      "authToken": "",
+      "fromNumber": "whatsapp:+14155238886"
+    },
+    "webhookUrl": ""
+  },
+  "ai": {
+    "provider": "smart-built-in",
+    "openaiApiKey": "",
+    "anthropicApiKey": "",
+    "model": "gpt-4o-mini",
+    "minMatchThreshold": 65
+  },
+  "googleSheets": {
+    "syncEnabled": false,
+    "sheetWebhookUrl": ""
+  },
+  "portals": {
+    "linkedin": true,
+    "indeed": true,
+    "naukri": true,
+    "apna": true
+  }
+}
